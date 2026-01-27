@@ -44,49 +44,72 @@
             </div>
         </section>
         <section id="Images">
+            <h2>Galeria</h2>
             <div class="carousel-container">
-                <div class="carousel-track">
-                    <div class="carousel-slide">
-                        <div class="image-column">
-                            <img src="./img/Frente.jpg" alt="Frente do robô">
-                            <img src="./img/lado-direto.jpg" alt="Lado direito do robô">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track">
+                        <div class="carousel-slide" data-slide="1">
+                            <div class="image-card">
+                                <img src="./img/Frente.jpg" alt="Frente do robô">
+                                <span class="image-label">Vista Frontal</span>
+                            </div>
                         </div>
-                    </div>
-                    <div class="carousel-slide">
-                        <div class="image-column">
-                            <img src="./img/lado-esquerdo.jpg" alt="Lado esquerdo do robô">
-                            <img src="./img/costa.jpg" alt="Costa do robô">
+                        <div class="carousel-slide" data-slide="2">
+                            <div class="image-card">
+                                <img src="./img/lado-direto.jpg" alt="Lado direito do robô">
+                                <span class="image-label">Lado Direito</span>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" data-slide="3">
+                            <div class="image-card">
+                                <img src="./img/lado-esquerdo.jpg" alt="Lado esquerdo do robô">
+                                <span class="image-label">Lado Esquerdo</span>
+                            </div>
+                        </div>
+                        <div class="carousel-slide" data-slide="4">
+                            <div class="image-card">
+                                <img src="./img/costa.jpg" alt="Costa do robô">
+                                <span class="image-label">Vista Traseira</span>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <button class="carousel-button prev">❮</button>
-                <button class="carousel-button next">❯</button>
+                <button class="carousel-button prev" aria-label="Anterior">❮</button>
+                <button class="carousel-button next" aria-label="Próximo">❯</button>
+                <div class="carousel-dots"></div>
             </div>
         </section>
     </div>
 
     <section id="Sistema">
+        <h2>Sistema</h2>
         <div class="sistema-container">
-            <div class="arma-column">
-                <h2>Arma</h2>
-                <img src="./img/arma.jpg" alt="Robô com os palitos de churrasco">
+            <div class="arma-card">
+                <h3>Arma</h3>
+                <div class="card-image">
+                    <img src="./img/arma.jpg" alt="Robô com os palitos de churrasco">
+                </div>
                 <p>A arma é feita com 2 servos motores, sendo eles um deles um Micro Servo 9g SG90 com ângulo de rotação
                     de 360 graus, e o outro Servo TowerPro MG90S com ângulo de rotação de 180 graus. Os dois possuem
                     dois palitos de churrasco colados para conseguirem acertar no balão adversário.</p>
             </div>
-            <section id="Hardware">
-            <div class="hardware-column">
-                <h2>Hardware</h2>
-                <div class="hardware-item">
-                    <img src="./img/shield.png" alt="O Driver Motor Shield L293D">
-                    <p>O Driver Motor Shield L293D</p>
-                </div>
-                <div class="hardware-item">
-                    <img src="./img/placa.png" alt="Placa Mega 2560 R3">
-                    <p>Placa Mega 2560 R3</p>
+            <div id="Hardware" class="hardware-card">
+                <h3>Hardware</h3>
+                <div class="hardware-grid">
+                    <div class="hardware-item">
+                        <div class="item-image">
+                            <img src="./img/shield.png" alt="O Driver Motor Shield L293D">
+                        </div>
+                        <p>Driver Motor Shield L293D</p>
+                    </div>
+                    <div class="hardware-item">
+                        <div class="item-image">
+                            <img src="./img/placa.png" alt="Placa Mega 2560 R3">
+                        </div>
+                        <p>Placa Mega 2560 R3</p>
+                    </div>
                 </div>
             </div>
-            </section>
         </div>
     </section>
 
@@ -113,7 +136,7 @@
                 </div>
                 <div class="member-details">
                     <h3>Melany Ayala</h3>
-                    <p>Estudante de Sistemas de informação - 2 Semestre</p>
+                    <p>Estudante de Sistemas de informação - 3 Semestre</p>
                     <p>Link para contato: <a href="https://linkedin.com/in/melany-ayala-653a02301"
                             target="_blank">linkedin.com/in/melany-ayala-653a02301</a></p>
                 </div>
@@ -125,7 +148,7 @@
                 </div>
                 <div class="member-details">
                     <h3>Hector Coelho</h3>
-                    <p>Estudante de Sistemas de informação - 2 Semestre</p>
+                    <p>Estudante de Sistemas de informação - 3 Semestre</p>
                     <p>Link para contato: <a href="https://linkedin.com/in/hector-coelho"
                             target="_blank">linkedin.com/in/hector-coelho</a></p>
                 </div>
@@ -137,7 +160,7 @@
                 </div>
                 <div class="member-details">
                     <h3>Eric Hirano</h3>
-                    <p>Estudante de Sistemas de informação - 2 Semestre</p>
+                    <p>Estudante de Sistemas de informação - 3 Semestre</p>
                     <p>Link para contato: <a href="mailto:ericrira2@gmail.com" target="_blank">ericrira2@gmail.com</a>
                     </p>
                 </div>
