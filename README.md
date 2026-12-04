@@ -12,7 +12,7 @@ Site de um projeto acadêmico de robótica da FIAP. Reúne a história do robô 
 - A equipe: Melany Ayala, Hector Coelho e Eric Hirano, estudantes do 5º semestre de Sistemas de Informação.
 - Um chat com perguntas e respostas sobre o projeto.
 
-🥚 **Easter egg:** abra o botão **Chat** no canto da tela e teste digitar `shreak` no nosso bot!
+ **Easter egg:** abra o botão **Chat** no canto da tela e teste digitar `shreak` no nosso bot!
 
 ## Rodar localmente
 
