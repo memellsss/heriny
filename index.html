@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -8,29 +8,39 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Calistoga&family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500..700&family=Inter:wght@400..700&display=swap"
         rel="stylesheet">
-    <title>JeffersonAyala</title>
+    <title>Heriny — Projeto de robótica</title>
+    <script src="./script.js" defer></script>
 </head>
 
-<body>
+<body id="inicio">
     <header>
-        <nav class="navbar">
-            <ul class="nav-links">
-                <li><a href="#Historia">Historia</a></li>
-                <li class="mobile-only"><a href="#Images">Images</a></li>
+        <nav class="navbar" aria-label="Navegação principal">
+            <a class="brand" href="#inicio">Heriny</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>
+                <svg class="menu-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+                <svg class="close-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path d="m6 6 12 12M18 6 6 18"/>
+                </svg>
+                Menu
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#Historia">História</a></li>
+                <li><a href="#Images">Galeria</a></li>
                 <li><a href="#Sistema">Sistema</a></li>
-                <li class="mobile-only"><a href="#Hardware">Hardware</a></li>
-                <li><a href="#Apresentacao">Apresentacao</a></li>
-                <li><a href="#Grupo">Grupo</a></li>
+                <li><a href="#Apresentacao">Apresentação</a></li>
+                <li><a href="#Grupo">Equipe</a></li>
             </ul>
         </nav>
     </header>
 
-    <div class="main-content-container">
-        <section id="Historia">
+    <main class="container">
+        <section class="page-section" id="Historia" tabindex="-1">
             <div class="history-content">
-                <h2>Historia</h2>
+                <h2 class="section-title">História</h2>
                 <p>Apresentamos o Jefersson Ayala nosso inovador robô de combate desenvolvido para o projeto Robocop. Com um
                     design focado em agilidade e precisão, seu objetivo é claro: estourar o balão dos adversários e
                     conquistar a vitória na arena!</p>
@@ -43,8 +53,8 @@
                     confiantes de que ele tem o potencial para se destacar e demonstrar nossa dedicação ao projeto.</p>
             </div>
         </section>
-        <section id="Images">
-            <h2>Galeria</h2>
+        <section class="page-section" id="Images" tabindex="-1">
+            <h2 class="section-title">Galeria</h2>
             <div class="carousel-container">
                 <div class="carousel-wrapper">
                     <div class="carousel-track">
@@ -74,27 +84,25 @@
                         </div>
                     </div>
                 </div>
-                <button class="carousel-button prev" aria-label="Anterior">❮</button>
-                <button class="carousel-button next" aria-label="Próximo">❯</button>
-                <div class="carousel-dots"></div>
+                <button class="carousel-button prev" type="button" aria-label="Foto anterior">❮</button>
+                <button class="carousel-button next" type="button" aria-label="Próxima foto">❯</button>
             </div>
         </section>
-    </div>
 
-    <section id="Sistema">
-        <h2>Sistema</h2>
+    <section class="page-section" id="Sistema" tabindex="-1">
+        <h2 class="section-title">Sistema</h2>
         <div class="sistema-container">
-            <div class="arma-card">
-                <h3>Arma</h3>
+            <section class="system-card" aria-labelledby="arma-title">
+                <h3 class="card-title" id="arma-title">Arma</h3>
                 <div class="card-image">
                     <img src="./img/arma.jpg" alt="Robô com os palitos de churrasco">
                 </div>
                 <p>A arma é feita com 2 servos motores, sendo eles um deles um Micro Servo 9g SG90 com ângulo de rotação
                     de 360 graus, e o outro Servo TowerPro MG90S com ângulo de rotação de 180 graus. Os dois possuem
                     dois palitos de churrasco colados para conseguirem acertar no balão adversário.</p>
-            </div>
-            <div id="Hardware" class="hardware-card">
-                <h3>Hardware</h3>
+            </section>
+            <section class="system-card" id="Hardware" aria-labelledby="hardware-title" tabindex="-1">
+                <h3 class="card-title" id="hardware-title">Hardware</h3>
                 <div class="hardware-grid">
                     <div class="hardware-item">
                         <div class="item-image">
@@ -109,12 +117,12 @@
                         <p>Placa Mega 2560 R3</p>
                     </div>
                 </div>
-            </div>
+            </section>
         </div>
     </section>
 
-    <section id="Apresentacao">
-        <h2>Apresentação</h2>
+    <section class="page-section" id="Apresentacao" tabindex="-1">
+        <h2 class="section-title">Apresentação</h2>
         <div class="videos-container">
             <div class="video-box">
                 <iframe src="https://www.youtube.com/embed/I9HEU-yAyjQ" title="Robô andando"
@@ -126,8 +134,8 @@
             </div>
         </div>
     </section>
-    <section id="Grupo">
-        <h2>Grupo</h2>
+    <section class="page-section" id="Grupo" tabindex="-1">
+        <h2 class="section-title">Equipe</h2>
         <div class="group-container">
 
             <div class="member-card">
@@ -136,9 +144,8 @@
                 </div>
                 <div class="member-details">
                     <h3>Melany Ayala</h3>
-                    <p>Estudante de Sistemas de informação - 3 Semestre</p>
-                    <p>Link para contato: <a href="https://linkedin.com/in/melany-ayala-653a02301"
-                            target="_blank">linkedin.com/in/melany-ayala-653a02301</a></p>
+                    <p>Sistemas de Informação · 5º semestre</p>
+                    <a href="https://www.linkedin.com/in/melany-ayala-653a02301" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
 
@@ -148,9 +155,8 @@
                 </div>
                 <div class="member-details">
                     <h3>Hector Coelho</h3>
-                    <p>Estudante de Sistemas de informação - 3 Semestre</p>
-                    <p>Link para contato: <a href="https://linkedin.com/in/hector-coelho"
-                            target="_blank">linkedin.com/in/hector-coelho</a></p>
+                    <p>Sistemas de Informação · 5º semestre</p>
+                    <a href="https://www.linkedin.com/in/hector-coelho" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
 
@@ -160,40 +166,82 @@
                 </div>
                 <div class="member-details">
                     <h3>Eric Hirano</h3>
-                    <p>Estudante de Sistemas de informação - 3 Semestre</p>
-                    <p>Link para contato: <a href="mailto:ericrira2@gmail.com" target="_blank">ericrira2@gmail.com</a>
-                    </p>
+                    <p>Sistemas de Informação · 5º semestre</p>
+                    <a href="https://www.linkedin.com/in/eric-hirano-handa-7b30b13bb/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
-            <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
-            <df-messenger intent="WELCOME" chat-title="JeffersonAyala" agent-id="ab148c8a-fd0b-4b5d-ae90-34c3781ac28e"
-                language-code="pt-br"></df-messenger>
         </div>
     </section>
+    </main>
 
-    <script src="./script.js"></script>
-</body>
 <footer>
-    <div class="footer-content">
-        <p>© 2025 Heriny. All rights reserved to Heriny.</p>
+    <div class="footer-content container">
+        <p>© 2025 Heriny. Projeto de robótica.</p>
         <div class="icone-container">
             <a href="https://github.com/memellsss/heriny">
-                <svg width="40" height="40" viewBox="0 0 24 24" fill="white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                </svg>
+                </svg> GitHub
             </a>
             <a href="https://www.youtube.com/channel/UC41aElwlHTOdDB99F3r_VFg">
-                <svg width="40" height="40" viewBox="0 0 24 24" fill="white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                </svg>
+                </svg> YouTube
             </a>
             <a href="https://www.linkedin.com/in/melany-ayala-653a02301">
-                <svg width="40" height="40" viewBox="0 0 24 24" fill="white">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
+                </svg> LinkedIn
             </a>
         </div>
     </div>
 </footer>
+
+    <button class="chat-launcher" type="button" aria-controls="Chat" aria-expanded="false" aria-haspopup="dialog" hidden>
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-5 3v-3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/>
+        </svg>
+        Chat
+    </button>
+    <dialog class="chat-panel" id="Chat" aria-labelledby="chat-title">
+        <div class="chat-header">
+            <span class="chat-avatar" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+                    <rect x="4" y="7" width="16" height="13" rx="4"/>
+                    <path d="M12 7V4M9 13v.5m6-.5v.5M10 17h4"/>
+                </svg>
+            </span>
+            <div>
+                <h2 id="chat-title" tabindex="-1">Pergunte ao Heriny</h2>
+                <p>Assistente do projeto</p>
+            </div>
+            <button class="chat-close" type="button" aria-label="Fechar chat">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path d="m6 6 12 12M18 6 6 18"/>
+                </svg>
+            </button>
+        </div>
+        <div class="chat-log" role="log" aria-label="Conversa com o Heriny" tabindex="0">
+            <p class="chat-message"><strong>Heriny: </strong>Oi! Quer conhecer o projeto? Escolha uma sugestão ou escreva a sua pergunta.</p>
+        </div>
+        <div class="chat-prompts" role="group" aria-labelledby="chat-suggestions">
+            <p id="chat-suggestions">Perguntas sugeridas</p>
+            <button type="button">Sobre o projeto</button>
+            <button type="button">Conhecer a equipe</button>
+            <button type="button">Ver os vídeos</button>
+            <button type="button">Qual é o peso do robô?</button>
+        </div>
+        <form class="chat-form">
+            <label for="chat-question">Sua pergunta</label>
+            <input id="chat-question" type="text" maxlength="160" required autocomplete="off" placeholder="Ex.: Onde vejo as fotos?">
+            <button type="submit">
+                Enviar
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 12h15m-6-6 6 6-6 6"/>
+                </svg>
+            </button>
+        </form>
+    </dialog>
+</body>
 
 </html>
